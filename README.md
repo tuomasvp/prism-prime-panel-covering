@@ -4,7 +4,7 @@
 
 [Tuomas Peronvuo](https://orcid.org/0009-0003-1626-3614) · 20 December 2026 · Research preprint
 
-[Main manuscript](hexagon_upload/main.tex) · [pdfLaTeX source ZIP](hexagon_upload/prism_hexagon_pdflatex.zip) · [Companion manuscripts](manuscripts/) · [Computational checks](replays/) · [AI disclosure](AI_PROVENANCE.md)
+**[Read the paper (PDF)](Prism-Prime-Panel-Covering.pdf)** · [LaTeX source](hexagon_upload/main.tex) · [pdfLaTeX source ZIP](hexagon_upload/prism_hexagon_pdflatex.zip) · [Companion manuscripts](manuscripts/) · [Computational checks](replays/) · [AI disclosure](AI_PROVENANCE.md)
 
 ## Result and scope
 
@@ -33,7 +33,7 @@ Use Python 3.10 or later with NumPy. From the repository root run
 bash verify_all.sh
 ```
 
-The script verifies the 50 entries of [SHA256SUMS](SHA256SUMS) and runs the arithmetic covering, barrier, frontiers, odds and transport suites. It uses the supplied tables. See the companion manuscripts for the separate C++17 and OpenMP regeneration steps. Last-place numerical differences in transport quadrature diagnostics can occur across platforms.
+The script verifies the 51 entries of [SHA256SUMS](SHA256SUMS) and runs the arithmetic covering, barrier, frontiers, odds and transport suites. It uses the supplied tables. See the companion manuscripts for the separate C++17 and OpenMP regeneration steps. Last-place numerical differences in transport quadrature diagnostics can occur across platforms.
 
 ## Reuse
 
