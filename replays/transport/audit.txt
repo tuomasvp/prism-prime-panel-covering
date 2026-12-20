@@ -1,0 +1,109 @@
+[PROVED] rational log bounds, four-tilt gain and five-tilt cost 0.6672702059271471 0.19228067007165603
+[PROVED] shape h4Y22, h2Y12 and rational lower bound on integral 19521 [(0, 32), (1, 13), (2, 17), (3, 13), (4, 11), (5, 10)] 0.2781987106245132
+[PROVED] scalar moment correction checked at h=12
+[EMPIRICAL] archive 0 8 4096 four, five, min slope 0.700519401 0.171281521 1.009767846
+[EMPIRICAL] archive 0 10 4096 four, five, min slope 0.692101599 0.177643016 1.003988645
+[EMPIRICAL] archive 0 12 2048 four, five, min slope 0.689673830 0.179403948 0.997396139
+[EMPIRICAL] archive 0 14 1024 four, five, min slope 0.689334429 0.179154020 1.000679739
+[EMPIRICAL] archive 0 16 2048 four, five, min slope 0.688924387 0.179396798 1.000337766
+[EMPIRICAL] archive 0 18 768 four, five, min slope 0.687970669 0.180631475 0.992995778
+[EMPIRICAL] archive 1 8 4096 four, five, min slope 0.702126135 0.170398815 1.010637072
+[EMPIRICAL] archive 1 10 4096 four, five, min slope 0.693687996 0.176296865 1.004221739
+[EMPIRICAL] archive 1 12 2048 four, five, min slope 0.689961487 0.178866590 1.001672123
+[EMPIRICAL] archive 1 14 1024 four, five, min slope 0.688500298 0.180386531 0.989810254
+[EMPIRICAL] archive 1 16 2048 four, five, min slope 0.688811830 0.179275247 1.000306734
+[EMPIRICAL] archive 1 18 768 four, five, min slope 0.688261252 0.180026549 1.000150908
+[PROVED] h 3 r 2 paths 5040
+  exact squared conditional norm 35/54 cores 21
+  mixed-count and exclusion checks, available pool 5 avoiding tuples 6
+  rho L0 L1 diagonal-corrected score 0.08571428571428572 0.2865079365079365 0.06534391534391534 0.6481481481481481
+  disjoint weighted agreement [(-1, 1.2508642), (1, 1.2726551)]
+  four-tilt lower, five-tilt upper old-polynomial 1.174027907 -0.086820784
+  four-tilt lower, five-tilt upper path-ratio 1.138482006 -0.073800693
+  Chebyshev star errors (H=1/2) 0.00048828125 0
+  signed extrapolation errors for star at d=4,5  0.0048828125 0
+  recurrence L1, interpolation numeric upper d=8,9 0.4262656 0.68095929
+  rational enclosure, recurrence upper at d=8,9, rounded up to 1e-8 0.680959
+  numeric grid nodes 47 quadrature error 0.0150487053 bound 0.803173812 fresh proxy max error 0.0523429516
+  numeric TV(Pois(1)), exact-endpoint score, path-grid score 0.2892634 0.3340583 0.2543856
+  strip u=1,3/2,2 max over all marks, true/path 0.044516237 0.034769019
+  Chebyshev H=1/2 max path integral, scale exp(-7) 0.104585972 0.000911882
+  early part beta=.2, sum absolute marked errors plus star, true/path 0.0056848294 0.0049306775
+[PROVED] exact path and coefficient identities verified for these records
+[PROVED] h 4 r 1 paths 1235520
+  exact squared conditional norm 96923/343200 cores 286
+  mixed-count and exclusion checks, available pool 9 avoiding tuples 8
+  rho L0 L1 diagonal-corrected score 0.24724164724164724 -0.058609600276266945 0.18263727013727013 0.2824096736596737
+  disjoint weighted agreement [(-1, 1.036045), (1, 1.0467028)]
+  four-tilt lower, five-tilt upper old-polynomial 0.801398987 0.101511271
+  four-tilt lower, five-tilt upper path-ratio 0.753199388 0.132355960
+  Chebyshev star errors (H=1/2) 0.0071950061 -0.00089066295
+  signed extrapolation errors for star at d=4,5  0.0996648343 -0.0188440822
+  recurrence L1, interpolation numeric upper d=8,9 0.16541267 0.24673579
+  rational enclosure, recurrence upper at d=8,9, rounded up to 1e-8 0.2467355
+  numeric grid nodes 123 quadrature error 0.000465497085 bound 0.428991338 fresh proxy max error 0.0363877276
+  numeric TV(Pois(1)), exact-endpoint score, path-grid score 0.1006048 0.0774806 0.0406473
+  strip u=1,3/2,2 max over all marks, true/path 0.027271721 0.023378593
+  Chebyshev H=1/2 max path integral, scale exp(-7) 0.030853963 0.000911882
+  early part beta=.2, sum absolute marked errors plus star, true/path 0.013697363 0.0089438773
+[PROVED] exact path and coefficient identities verified for these records
+[EMPIRICAL] h 8 r 3 paths 4096
+  rho L0 L1 diagonal-corrected score 0.0968017578125 -0.004343910822792659 0.05797028072296627 0.07799927555657679
+  disjoint weighted agreement [(-1, 1.0081628), (1, 1.0086693)]
+  four-tilt lower, five-tilt upper old-polynomial 0.703871838 0.168356461
+  four-tilt lower, five-tilt upper path-ratio 0.698233336 0.172384748
+  Chebyshev star errors (H=1/2) 0.0084109656 -0.0013314915
+  signed extrapolation errors for star at d=4,5  0.128624999 -0.0323985853
+  recurrence L1, interpolation numeric upper d=8,9 0.025351984 0.034528031
+  rational enclosure, recurrence upper at d=8,9, rounded up to 1e-8 0.03452774
+  numeric grid nodes 1279 quadrature error 3.25226882e-07 bound 0.0673472632 fresh proxy max error 0.0115734291
+  numeric TV(Pois(1)), exact-endpoint score, path-grid score 0.0229081 0.0224483 0.0074113
+  strip u=1,3/2,2 max over all marks, true/path 0.011896897 0.003915663
+  Chebyshev H=1/2 max path integral, scale exp(-7) 0.004529547 0.000911882
+  early part beta=.2, sum absolute marked errors plus star, true/path 0.0011659843 0.001247943
+[PROVED] exact path and coefficient identities verified for these records
+[EMPIRICAL] h 10 r 4 paths 3072
+  rho L0 L1 diagonal-corrected score 0.059244791666666664 0.03588537791418651 0.036106589988425926 0.0849823363529922
+  disjoint weighted agreement [(-1, 1.0046314), (1, 1.0035963)]
+  four-tilt lower, five-tilt upper old-polynomial 0.689863996 0.180655953
+  four-tilt lower, five-tilt upper path-ratio 0.689338079 0.180764682
+  Chebyshev star errors (H=1/2) 0.0082264028 -0.001306982
+  signed extrapolation errors for star at d=4,5  0.126039028 -0.031914808
+  recurrence L1, interpolation numeric upper d=8,9 0.028666862 0.03130256
+  rational enclosure, recurrence upper at d=8,9, rounded up to 1e-8 0.03130226
+  numeric grid nodes 2702 quadrature error 5.74780818e-08 bound 0.0382904918 fresh proxy max error 0.00586763679
+  numeric TV(Pois(1)), exact-endpoint score, path-grid score 0.0137733 0.0176166 0.0124482
+  strip u=1,3/2,2 max over all marks, true/path 0.005641816 0.002532189
+  Chebyshev H=1/2 max path integral, scale exp(-7) 0.005040661 0.000911882
+  early part beta=.2, sum absolute marked errors plus star, true/path 0.00043603581 0.00035717392
+[PROVED] exact path and coefficient identities verified for these records
+[EMPIRICAL] h 12 r 4 paths 2048
+  rho L0 L1 diagonal-corrected score 0.03369140625 -0.02645422557043651 0.0238323974609375 0.005833217918635973
+  disjoint weighted agreement [(-1, 1.0019668), (1, 1.0012662)]
+  four-tilt lower, five-tilt upper old-polynomial 0.684871998 0.184341715
+  four-tilt lower, five-tilt upper path-ratio 0.684635731 0.184182140
+  Chebyshev star errors (H=1/2) 0.0081120211 -0.0012886471
+  signed extrapolation errors for star at d=4,5  0.124293378 -0.0314847606
+  recurrence L1, interpolation numeric upper d=8,9 0.0091970275 0.010038065
+  rational enclosure, recurrence upper at d=8,9, rounded up to 1e-8 0.0100378
+  numeric grid nodes 4962 quadrature error 1.39901411e-09 bound 0.0252025738 fresh proxy max error 0.00162178247
+  numeric TV(Pois(1)), exact-endpoint score, path-grid score 0.0037615 0.0043630 0.0046544
+  strip u=1,3/2,2 max over all marks, true/path 0.001926981 0.0011299
+  Chebyshev H=1/2 max path integral, scale exp(-7) 0.001869718 0.000911882
+  early part beta=.2, sum absolute marked errors plus star, true/path 0.00017255073 0.00010952551
+[PROVED] exact path and coefficient identities verified for these records
+[EMPIRICAL] h 14 r 4 paths 1024
+  rho L0 L1 diagonal-corrected score 0.013671875 0.03157796223958333 0.005296495225694444 0.04222831965172053
+  disjoint weighted agreement [(-1, 1.0006063), (1, 1.0006556)]
+  four-tilt lower, five-tilt upper old-polynomial 0.693392759 0.175311397
+  four-tilt lower, five-tilt upper path-ratio 0.695723136 0.172080365
+  Chebyshev star errors (H=1/2) 0.0081680173 -0.0012975607
+  signed extrapolation errors for star at d=4,5  0.125158129 -0.0317104469
+  recurrence L1, interpolation numeric upper d=8,9 0.019565846 0.020139578
+  rational enclosure, recurrence upper at d=8,9, rounded up to 1e-8 0.02013925
+  numeric grid nodes 8279 quadrature error 1.43818697e-10 bound 0.0181182661 fresh proxy max error 0.00323976555
+  numeric TV(Pois(1)), exact-endpoint score, path-grid score 0.0120964 0.0139928 0.0155322
+  strip u=1,3/2,2 max over all marks, true/path 0.003755346 0.003360601
+  Chebyshev H=1/2 max path integral, scale exp(-7) 0.005176255 0.000911882
+  early part beta=.2, sum absolute marked errors plus star, true/path 0.0001128541 5.626583e-05
+[PROVED] exact path and coefficient identities verified for these records

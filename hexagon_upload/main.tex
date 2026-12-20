@@ -1,0 +1,212 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs}
+\usepackage{geometry}
+\usepackage{hyperref}
+\usepackage{microtype}
+
+\geometry{margin=1in}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Prb}{\mathbb{P}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\Pois}{\mathrm{Pois}}
+\newcommand{\Bin}{\mathrm{Bin}}
+\newcommand{\TV}{d_{\mathrm{TV}}}
+\newcommand{\sB}{\mathsf{B}}
+\newcommand{\cH}{\mathcal{H}}
+\newcommand{\cM}{\mathcal{M}}
+\newcommand{\cW}{\mathcal{W}}
+\newcommand{\cT}{\mathcal{T}}
+\newcommand{\cG}{\mathcal{G}}
+\newcommand{\cN}{\mathcal{N}}
+\newcommand{\leg}[2]{\left(\frac{#1}{#2}\right)}
+
+\title{\textbf{An Unconditional Arithmetic Coupon-Collector Theorem for Random Multiquadratic Extensions}\\[0.5em]
+\large Poisson statistics for the last missing Frobenius elements and a Gumbel law for complete coverage}
+\author{Tuomas Peronvuo\thanks{ORCID \href{https://orcid.org/0009-0003-1626-3614}{0009-0003-1626-3614}.}}
+\date{20 December 2026}
+\hypersetup{pdftitle={An Unconditional Arithmetic Coupon-Collector Theorem for Random Multiquadratic Extensions},pdfauthor={Tuomas Peronvuo},hidelinks}
+\setlength{\emergencystretch}{2em}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Let $F=\mathbb{Q}(\sqrt{p_1},\ldots,\sqrt{p_h})$, where the $p_j$ are distinct primes sampled uniformly without replacement from $(Y,2Y]$. The degree is $n=2^h$. We read the primes $\ell\equiv17\pmod{32}$ outside this interval in increasing order and record their Frobenius elements in $F$. When $h\to\infty$ and $h=o(\log Y)$, we obtain an unconditional Poisson limit of mean $e^{-x}$ for the number of elements still missing after $\lfloor n(\log n+x)\rfloor$ observations. The first index of complete coverage, divided by $n$ and centered at $\log n$, has a standard Gumbel limit. We also give bounds on the completion window when $\liminf(\log Y)/h>2(\log 2)^2$. In the separate regime $h=Y^{a+o(1)}$ with $0<a<1/2$, we bound the missing fraction unconditionally and study prescribed lists and elliptic trace sums under explicit Riemann hypotheses. The full-alphabet limit in this latter regime remains open.
+\end{abstract}
+
+\section{The covering problem}
+In the classical coupon collector problem, independent uniform draws from $n$ labels yield a Gumbel limit for the time at which every label has appeared \cite{ER}. Here a single random choice of a number field determines the entire sequence of labels. We ask how many primes one must inspect to see every element of its Galois group.
+
+Let $h,Y\to\infty$ and draw an ordered sample of $h$ distinct primes
+$p_1,\ldots,p_h$ uniformly from $(Y,2Y]$. Let $\ell_1,\ell_2,\ldots$ be the increasing primes congruent to $17\bmod 32$ outside that interval. The prime square classes are independent, by taking valuations at the $p_j$. Thus the Galois group of $F$ identifies with $\{\pm1\}^h$ via the action on the square roots. The prime $\ell_i$ is unramified in $F$. Its Frobenius element is the word
+\[
+  w_i=\left(\leg{p_j}{\ell_i}\right)_{j=1}^h
+     =\left(\leg{\ell_i}{p_j}\right)_{j=1}^h .
+\]
+The first equality follows from Euler's criterion applied to the Frobenius action. The second uses quadratic reciprocity and $\ell_i\equiv1\bmod4$. All probabilities below refer to the sample of row primes.
+
+Write $n=2^h$, $N_z(T)=\#\{i\le T:w_i=z\}$ and
+\[
+ U(T)=\#\{z:N_z(T)=0\},\qquad T_*=\min\{T:U(T)=0\}.
+\]
+The index $T_*$ counts eligible primes. For every fixed panel, the Chinese remainder theorem and Dirichlet's theorem give infinitely many eligible primes for each word. Throughout, $\log$ is natural unless a base is displayed. Put $T(x)=\lfloor n(\log n+x)\rfloor$ and $\lambda=e^{-x}$.
+
+\begin{theorem}[Full coverage]\label{thm:main}
+If $h=o(\log Y)$, then for every fixed real $x$,
+\[
+ U(T(x))\ \Rightarrow\ \Pois(e^{-x}),\qquad
+ \Pr\{T_*/n-\log n\le x\}\longrightarrow\exp(-e^{-x}).
+\]
+No Riemann hypothesis is assumed.
+\end{theorem}
+
+This research announcement gives the deduction from the arithmetic estimates in the companion manuscripts \cite{repository}. We specify the inputs and their locations throughout. In particular, the arithmetic argument for the next lemma is in \emph{Directional Covering}, sections A, G and U.
+
+\section{From arithmetic moments to the last missing element}
+Write $(v)_j=v(v-1)\cdots(v-j+1)$ for a falling factorial.
+\begin{lemma}[Arithmetic input, Directional Covering, Theorem U, part 2]\label{lem:input}
+Fix a positive integer $r$ and a real $x$. If $\liminf (\log Y)/h>r(\log 2)^2$, there are events $G_h$ of probability tending to one such that
+\[
+ \E[(U(T(x)))_j\mid G_h]=\lambda^j+o(1),\qquad 1\le j\le r.
+\]
+If $\liminf(\log Y)/h>r\log 2$, the same estimates hold without conditioning.
+\end{lemma}
+
+\paragraph{How exceptional positions enter the estimate.}
+The companion proof uses the real-character large sieve \cite{HB}, the multiplicative large sieve and a hybrid zero-density estimate \cite{LT}. It controls the exceptional positions before passing to the original count. We record the restoration step because a small proportion of excluded primes can still change the last arrival.
+
+Let $E$ be the exceptional column positions and $U^g$ the missing count on their complement. In the exceptional-set argument of section U, $|E|\le n^\epsilon$ with $0<\epsilon<1$, and $G_h$ excludes a small set of row primes. The directional estimates on the retained table give joint avoidance probability $(1+o(1))e^{-jT/n}$ for $j$ distinct words through order $r$, uniformly on averaging over the allowed panels. They also give the corresponding estimate on the table obtained by multiplying every retained word coordinatewise by $w_e$ for any fixed $e\in E$. This second estimate accounts for the dependence on the exceptional word.
+
+For each ordered tuple lost when the exceptional positions are restored, choose a newly represented entry and a position $e$ representing it. After translation this entry is the all-plus word. There are at most $j$ choices of entry and $(n-1)_{j-1}$ choices for the other translated labels. All must have been absent from the translated retained table. Thus
+\[
+ 0\le \E[(U^g)_j-(U)_j\mid G_h]
+ \le j|E|(n-1)_{j-1}O_j(n^{-j})=o(1).
+\]
+Summing the first avoidance estimate over ordered tuples gives
+$(n)_j e^{-jT/n}(1+o(1))\to\lambda^j$. The companion proof deals separately with very large $Y$ and the cost of restoring exceptional rows.
+
+\begin{proof}[Proof of Theorem~\ref{thm:main} from Lemma~\ref{lem:input}]
+Since $(\log Y)/h\to\infty$, the unconditional part of the lemma applies at every fixed order. The first moment gives tightness. For each $j$, the bound at order $j+1$ gives uniform integrability at order $j$, by $(v)_{j+1}=(v-j)(v)_j$ for $v>j$. Hence each subsequential limit has all factorial moments $\lambda^j$. For any such limit $V$ and $t\ge0$, the binomial formula and monotone convergence give
+\[
+ \E(1+t)^V=\sum_{j\ge0}\frac{t^j}{j!}\E(V)_j=\exp(\lambda t).
+\]
+This determines the Poisson law. Finally $\{T_*\le T(x)\}=\{U(T(x))=0\}$. Evaluating the limiting distribution function at $1/2$ gives the Gumbel assertion.
+\end{proof}
+
+\begin{theorem}[Completion window, Directional Covering, Theorem W]
+If $\liminf(\log Y)/h>2(\log 2)^2$, then $Z_h=T_*/n-\log n$ is tight. Every subsequential weak limit has a density bounded almost everywhere by $e^{-x}$. For fixed $x$,
+\[
+ \max(0,1-\lambda)\le\liminf\Pr(Z_h\le x)
+ \le\limsup\Pr(Z_h\le x)\le(1+\lambda)^{-1}.
+\]
+\end{theorem}
+\begin{proof}
+Apply Lemma~\ref{lem:input} with $r=2$. Conditional on $G_h$, the first two ordinary moments tend to $\lambda$ and $\lambda+\lambda^2$. Markov's inequality and Cauchy--Schwarz give the two bounds after removing the event of vanishing probability. Letting $x$ tend to either end of the real line gives tightness. Since $2(\log 2)^2>\log 2$, the first moment also converges unconditionally. Monotonicity of the missing count gives, for $u<v$,
+\[
+ \Pr(u<Z_h\le v)\le\E[U(T(u))-U(T(v))]\longrightarrow e^{-u}-e^{-v}.
+\]
+Pass to a subsequence at continuity endpoints of its limit and approximate arbitrary intervals from outside. The limiting measure is dominated by $e^{-x}\,dx$.
+\end{proof}
+
+At this same threshold the companion manuscript proves $\E|A-\Lambda_1|+\E|\Lambda_1-\Lambda_2|\to0$ in (W3) and its proof. Here $A$ is the conditional mean of $U$ given the first $h-1$ rows. With $k$ rows left, $X_y$ counts the columns with prefix $y$ of length $h-k$, and $\Lambda_k=2^k\sum_y(1-2^{-k})^{X_y}$. The finite-order bounds alone leave the limiting profile at a fixed finite ratio undetermined.
+
+
+\section{Two further scales}
+\paragraph{Intermediate growth.}
+In the notation of \emph{Directional Covering}, (L5)--(L6), assume the Riemann hypothesis for the Riemann zeta function and all primitive Dirichlet $L$-functions, denoted by (D). For $\liminf(\log Y)(\log h)/h>2(\log 2)^2$ the expected positive starting correction tends to zero. With $4(\log 2)^2$ in place of $2(\log 2)^2$, the signed sum of the large-cell errors from $\lceil\tfrac12\log_2 h\rceil$ through $\lceil\log_2 h\rceil$ tends to zero for each fixed generating-function argument in $(0,1)$.
+
+\paragraph{Polynomial growth.}
+For the rest of the paper fix $0<a<1/2$ and let $h=Y^{a+o(1)}$. In this case $(\log Y)/h\to0$, outside the range of Theorem~\ref{thm:main}. Write $\delta=1/(2a)-1$, $\beta=1/a-1$ and $\sigma=\beta/(2\log 2)$.
+\begin{theorem}[Missing fraction, Arithmetic Covering, Theorem 1.I]
+For fixed $x$ and $\epsilon>0$, unconditionally,
+\[
+ \Pr\!\left\{U(T(x))/n\le\exp[-(\sigma-\epsilon)(\log h)^2]\right\}\to1 .
+\]
+\end{theorem}
+\begin{proof}[Deduction from the terminal moment estimate]
+In \emph{Arithmetic Covering}, sections 1--5, the moment comparison for a uniformly sampled word, with the specified truncation and exceptional support removed, reaches even orders $r\le c\log_2 h$ for each fixed $0<c<\beta$. Let $r$ be the largest such even order and $m=T(x)/n$. The centered moment bound is $(Crm)^{r/2}$ for an absolute constant $C$ large enough. A missing word has centered deviation $m$ even after truncation. Thus on the conditioned sampling space the mean missing fraction is at most
+\[
+ (Cr/m)^{r/2}=\exp[-(c/(2\log 2)+o(1))(\log h)^2].
+\]
+Choose $c$ close enough to $\beta$, use Markov's inequality and restore the exceptional event of probability $o(1)$ as in (9) of that manuscript.
+\end{proof}
+At $a=1/3$ the coefficient is $1/\log 2$, four times the earlier $\delta/(2\log 2)$. Theorem 2 of \emph{Pinned Transport} also gives an unconditional estimate for the capped pooled derivatives in its equation (8), down to $\log_2 h-\log_2\log h+O(1)$ remaining rows. The missing-fraction bound still permits an unbounded number of absent words.
+
+\paragraph{Open problem.}
+Even under (D) the full-alphabet limit in this regime remains open in this work. Section B.5 of \emph{Directional Covering} reduces the count law under (D) to vanishing of the signed bilinear comparison (B14) for a dense set of $s\in(0,1)$. The total absolute kernel mass is $O_{s,x}(h^3\log h)$. Establishing cancellation against the quadratic characters is a separate step.
+
+\section{Conditioning and elliptic traces for prescribed lists}
+Fix a deterministic list $\cW$ of $K$ distinct words. Let $T_{\cW}$ denote its completion index, $T_K=\lfloor n(\log K+x)\rfloor$, $t=T_K/n$ and $\cM$ the set of its missing indices at $T_K$. Write $\cH_b$ for the information in the first $h-b$ rows, with $b\ge1$ deterministic. Let $\sB_p$ be the independent inclusion law on the list with $p=e^{-t}$.
+
+\paragraph{Counts and identities.}
+Assume (D). For $K\to\infty$ with $\log K=o(\log h)$, Theorem C1 of \emph{Barrier Extensions} gives convergence in probability of the conditional law of $|\cM|$ to $\Pois(\lambda)$ in total variation, even for $b=1$. If $t/2^b\to\theta\in[0,\infty]$, the limiting distance for the set itself is
+\[
+ \TV(\mathcal L(\cM\mid\cH_b),\sB_p)
+ \ \xrightarrow{\Pr}\
+ \sum_{v\ge1}e^{-\lambda}\frac{\lambda^v}{v!}
+ \left[2\Phi\!\left(\frac{\sqrt{v\theta}}{2}\right)-1\right],
+\]
+where $\Phi$ is the standard normal distribution function. For example, with $x=0$ and one row left, the limiting distance is $1-e^{-1}$ even though the count has a Poisson limit of mean one.
+
+For $K=h^{\gamma+o(1)}$ and $0<\gamma<\delta/(8\log 2)$ these two conclusions hold for most lists drawn uniformly from the full alphabet, in the sense of \emph{Two Frontiers}, sections 1 and 6--8. There is also a different product law assigning probability $(1-2^{-b})^{S_{y(z)}}$ to each index $z$, where $S_{y(z)}$ counts the columns matching its revealed prefix. For most polynomial lists in this range, the conditional missing-set law approaches this latter product law exactly along depths with $b\to\infty$. At $b=1$, for every fixed list in the smaller range $0<\gamma<\delta/((4u_*+8)\log 2)$,
+\[
+ \max_{z\in\cW}\frac{S_{y(z)}}{2t}\xrightarrow{\Pr}u_*,
+ \qquad u_*>1,\quad u_*\log u_*-u_*+1=\tfrac12 .
+\]
+See equation (3) of \emph{Two Frontiers}. Here $u_*=2.155535\ldots$.
+
+\paragraph{A trace sum indexed by the completing prime.}
+Return to deterministic lists with $K\to\infty$ and $\log K=o(\log h)$. In addition to (D), assume the Riemann hypothesis for the completed $L$-functions of elliptic curves over $\mathbb Q$, denoted by (E). Write
+\[
+ E_u:\ y^2=x(x+u)(x+4u),\qquad a_p(E_u)=p+1-\#E_u(\mathbb F_p).
+\]
+Let $d$ be a deterministic squarefree product of eligible column primes, possibly $1$, with $\sqrt{h/Y}(\log Y)^2\log(2Yd)=o(1)$. Set $\ell_*=\ell_{T_{\cW}}$. Theorem D of \emph{Barrier Extensions} gives
+\[
+ \left(\frac{T_{\cW}}n-\log K,\;
+ \frac1{\sqrt h}\sum_{j=1}^h\frac{a_{p_j}(E_{d\ell_*})}{\sqrt{p_j}}\right)
+ \ \Rightarrow\ (\cG,\cN),
+\]
+where $\cG$ is standard Gumbel and $\cN$ is an independent standard normal. The completing prime enters the twist. The traces are evaluated at the row primes. Indeed, for $p\nmid6u$, substituting $x=uX$ in the point count gives $a_p(E_u)=(u/p)a_p(E_1)$. This expresses the summands as the signs of the last word times the normalized traces of $E_d$ at the row primes. The proof uses the fixed-curve Sato--Tate theorem \cite{BLGG}. For each fixed $r\ge2$ the corresponding sums for the final $r$ words converge to independent standard normals precisely when
+\[
+ \frac{1}{K(K-1)}\sum_{\substack{z,z'\in\cW\\z\ne z'}}
+ \left(\frac{z\cdot z'}{h}\right)^2\to0
+\]
+by section 7.1, equation (D2), of that manuscript.
+
+\section{Proofs and computational checks}
+The companion repository \cite{repository} contains eight manuscripts and five replay suites. The principal arithmetic argument appears in
+\href{https://github.com/tuomasvp/prism-prime-panel-covering/blob/main/manuscripts/Prism_Directional_Covering.md}{\emph{Directional Covering}}, with supporting estimates in \emph{Antipodal Load} and \emph{Arithmetic Covering}. The other manuscripts study conditioning, derivatives, and proposed reductions. Each manuscript retains its own equation numbers.
+
+The finite checks include $5{,}040$ paths at $h=3$, $1{,}235{,}520$ at $h=4$, $132$ trace identities, $65$ Charlier polynomial checks, $20{,}652$ mixed differences, $120$ ordered hypergraph inequalities and $3{,}105{,}024$ completion pairs at $h=14$. The scripts check identities and numerical examples. The asymptotic claims depend on the mathematical arguments.
+
+\begin{thebibliography}{9}
+\bibitem{ER} P. Erd\H{o}s and A. R\'enyi,
+\href{https://real.mtak.hu/201134/}{On a classical problem of probability theory},
+\emph{Magyar Tud. Akad. Mat. Kutat\'o Int. K\"ozl.} \textbf{6} (1961), 215--220.
+\bibitem{HB} D. R. Heath-Brown,
+\href{https://doi.org/10.4064/aa-72-3-235-275}{A mean value estimate for real character sums},
+\emph{Acta Arith.} \textbf{72} (1995), 235--275.
+\bibitem{LT} R. J. Lemke Oliver and J. Thorner,
+\href{https://doi.org/10.1093/imrn/rnx309}{Effective log-free zero density estimates for automorphic $L$-functions and the Sato--Tate conjecture},
+\emph{Int. Math. Res. Not.} (2019), no.~22. See the introduction for the classical hybrid density estimate.
+\bibitem{BLGG} T. Barnet-Lamb, T. Gee and D. Geraghty,
+\href{https://arxiv.org/abs/0912.1054}{The Sato--Tate conjecture for Hilbert modular forms}, arXiv:0912.1054.
+\bibitem{repository} T. Peronvuo, \emph{Prism prime-panel covering. Companion manuscripts and computational checks} (2026).
+\url{https://github.com/tuomasvp/prism-prime-panel-covering}.
+\end{thebibliography}
+
+\section*{AI Usage and Provenance Disclosure}
+Tuomas Peronvuo (ORCID 0009-0003-1626-3614) directed the research and takes responsibility for this work. The text is primarily AI-generated. A human has checked and understood some parts of the contribution. OpenAI Astra 6.3 and Google Gemini assisted with proof exploration, companion derivations, analytical checks, replay scripts and \LaTeX{} drafting. OpenAI Codex assisted with publication editing, checking references against the companion manuscripts and replaying the supplied computations. The AI systems are tools and have no authorship role.
+\end{document}

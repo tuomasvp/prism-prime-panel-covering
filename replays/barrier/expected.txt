@@ -1,0 +1,17 @@
+h 8 prefix_size 8 pairs 4692 triple_incidences 27610 equal_pair_incidences 9190
+h 8 terminal_index 591 prime 101873 last_label 8 trace_identities 24
+h 8 rows_left 1 draws 68 masks 256 TV_actual_suffix 4131495/71303168 TV_suffix_product 1533250023503/140737488355328
+h 8 rows_left 2 draws 4692 masks 256 TV_actual_suffix 274209503224339/6878544743366656 TV_suffix_product 20420964070971784952315844546497651612312752628632552575/784637716923335095479473677900958302012794430558004314112
+h 10 prefix_size 10 pairs 16002 triple_incidences 177324 equal_pair_incidences 44464
+h 10 terminal_index 1710 prime 323249 last_label 1 trace_identities 30
+h 10 rows_left 1 draws 126 masks 256 TV_actual_suffix 11101/129024 TV_suffix_product 272952257/536870912
+h 10 rows_left 2 draws 16002 masks 256 TV_actual_suffix 74064408743/1073876041728 TV_suffix_product 19656544425946338074477352974838351/166153499473114484112975882535043072
+h 12 prefix_size 10 pairs 41006 triple_incidences 493420 equal_pair_incidences 124138
+h 12 terminal_index 6627 prime 1401809 last_label 0 trace_identities 36
+h 12 rows_left 1 draws 202 masks 256 TV_actual_suffix 297107/3309568 TV_suffix_product 17432113411/137438953472
+h 12 rows_left 2 draws 41006 masks 256 TV_actual_suffix 22502463049749/704477715759104 TV_suffix_product 39427870535556401393178258762421877261399823/713623846352979940529142984724747568191373312
+h 14 prefix_size 14 pairs 97656 triple_incidences 3658624 equal_pair_incidences 609090
+h 14 terminal_index 23732 prime 5504017 last_label 0 trace_identities 42
+h 14 rows_left 1 draws 312 masks 256 TV_actual_suffix 11827/106496 TV_suffix_product 509261/8388608
+h 14 rows_left 2 draws 97656 masks 256 TV_actual_suffix 1169951707/17066622976 TV_suffix_product 87061578041603443901917535017119/649037107316853453566312041152512
+Poisson polynomial identity pairs 65

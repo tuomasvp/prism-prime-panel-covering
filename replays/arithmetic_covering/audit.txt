@@ -1,0 +1,17 @@
+[PROVED] T 16 mixed differences 20652 sorted hypergraphs 120
+[PROVED] exact injection, factorial conversion, appended incidences, rejected extensions 928 large-cell checks 168
+[PROVED] Charlier sandwich and both exact comparator moments
+[PROVED] corrected parity perturbation and 1+3.6 log(e/3.6)<0
+[PROVED] terminal marked inequality on all h=3 panels
+h cores pairs share bounded2 earlyratio holemean completion
+[PROVED] h 3 exhaustive omitted-row pairs 420 rho 3/35 L0 361/1260
+[PROVED] conditional overlap weights, Stein squares, marked intercepts and Taylor signs
+[PROVED] 3 21 420 0.08571429 0.08571429 0.90679670 0.42857143 0.65714286
+[PROVED] h 4 exhaustive omitted-row pairs 25740 rho 1591/6435 L0 -5431/92664
+[PROVED] conditional overlap weights, Stein squares, marked intercepts and Taylor signs
+[PROVED] 4 286 25740 0.24724165 0.23282828 0.92535398 0.79160839 0.39440559
+[EMPIRICAL] 8 160 728960 0.07551855 0.06181409 0.99829446 0.85000000 0.42095588
+[EMPIRICAL] 10 96 1512000 0.04729497 0.03510516 0.99308632 0.95056217 0.38525132
+[EMPIRICAL] 12 48 1948896 0.02270824 0.01702810 0.99524031 0.97070957 0.38191007
+[EMPIRICAL] 14 32 3105024 0.01286431 0.00939220 0.99988594 0.99989984 0.36598558
+PASS

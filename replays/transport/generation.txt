@@ -1,0 +1,6 @@
+h=3 injected paths=5040 pool=7 T=16 last=1777
+h=4 injected paths=1235520 pool=13 T=44 last=5393
+h=8 injected paths=4096 pool=75 T=1419 last=261329
+h=10 injected paths=3072 pool=135 T=7097 last=1504817
+h=12 injected paths=2048 pool=213 T=34069 last=8093873
+h=14 injected paths=1024 pool=325 T=158991 last=41944561
